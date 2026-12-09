@@ -1,0 +1,156 @@
+{
+ "primary-menu": [
+  {
+   "title": "主頁",
+   "url": "/",
+   "children": []
+  },
+  {
+   "title": "心靈博客",
+   "url": "/blog/",
+   "children": [
+    {
+     "title": "所有文章",
+     "url": "/blog/",
+     "children": []
+    },
+    {
+     "title": "心靈見證",
+     "url": "/category/神是我心靈的導航者/",
+     "children": []
+    },
+    {
+     "title": "愛的篇章",
+     "url": "/category/神的愛能滿足人心/",
+     "children": []
+    },
+    {
+     "title": "聖經故事",
+     "url": "/category/聖經的故事-於教訓-督責-都是有益的/",
+     "children": []
+    },
+    {
+     "title": "良言甘語",
+     "url": "/category/良言甘語甦醒人心/",
+     "children": []
+    },
+    {
+     "title": "詩詞靈歌",
+     "url": "/category/不住禱告和讚美神-成為信徒心靈的喜樂/",
+     "children": []
+    },
+    {
+     "title": "電子單張",
+     "url": "/category/電子媒介，網上傳訊：佳美福音！/",
+     "children": []
+    }
+   ]
+  },
+  {
+   "title": "信徒見證",
+   "url": "/信徒見證/",
+   "children": []
+  },
+  {
+   "title": "下載書刊",
+   "url": "/下載書刊-2/",
+   "children": []
+  },
+  {
+   "title": "聆賞音訊",
+   "url": "/聆賞音訊/",
+   "children": [
+    {
+     "title": "聆賞音訊目錄",
+     "url": "/聆賞音訊/",
+     "children": []
+    },
+    {
+     "title": "恩光照路",
+     "url": "/聆賞音訊/恩光照路/",
+     "children": []
+    },
+    {
+     "title": "信徒詩歌精選",
+     "url": "/聆賞音訊/詩章頌詞靈歌/",
+     "children": []
+    },
+    {
+     "title": "最新影音",
+     "url": "/聆賞音訊/福音影片/",
+     "children": []
+    },
+    {
+     "title": "口唱心和",
+     "url": "/聆賞音訊/口唱心和/",
+     "children": []
+    },
+    {
+     "title": "小光芒聆赏系列(一)",
+     "url": "/about-2/愛的篇章聆聽版/",
+     "children": []
+    },
+    {
+     "title": "小光芒聆赏系列(二)",
+     "url": "/about-2/小光芒聆赏系列二/",
+     "children": []
+    }
+   ]
+  },
+  {
+   "title": "關於及聯絡",
+   "url": "/與我們聯絡/",
+   "children": [
+    {
+     "title": "救主要我作一光芒",
+     "url": "/與我們聯絡/救主要我作一光芒/",
+     "children": []
+    }
+   ]
+  },
+  {
+   "title": "風景牆紙",
+   "url": "/風景牆紙/",
+   "children": []
+  }
+ ],
+ "footer-menu": [
+  {
+   "title": "電子單張",
+   "url": "/category/電子媒介，網上傳訊：佳美福音！/",
+   "children": []
+  },
+  {
+   "title": "福音和救恩",
+   "url": "/福音和救恩/",
+   "children": []
+  },
+  {
+   "title": "信徒詩歌精選",
+   "url": "/聆賞音訊/詩章頌詞靈歌/",
+   "children": []
+  },
+  {
+   "title": "詩詞靈歌",
+   "url": "/category/不住禱告和讚美神-成為信徒心靈的喜樂/",
+   "children": []
+  },
+  {
+   "title": "聖經故事",
+   "url": "/category/聖經的故事-於教訓-督責-都是有益的/",
+   "children": []
+  }
+ ],
+ "top-menu": [
+  {
+   "title": "福音本是神的大能, 要救一切相信的.",
+   "url": "/福音和救恩/",
+   "children": []
+  },
+  {
+   "title": "英文網頁",
+   "url": "https://attract.sunbeamspirit.com",
+   "children": []
+  }
+ ]
+}

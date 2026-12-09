@@ -1,0 +1,10 @@
+{
+  "note": "Counts from the Phase 1 export (work/export/chi). Change only when items are added or removed on purpose (the new-post / add-sermon / add-photos / remove-item scripts do this for you).",
+  "items": 562,
+  "byType": {
+    "post": 345,
+    "page": 113,
+    "sermons": 80,
+    "gallery": 24
+  }
+}

@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { u } from '../lib/site';
+---
+<Base title="搜尋" path="/search/">
+  <link slot="head" rel="stylesheet" href={u('/pagefind/pagefind-ui.css')}>
+  <div class="page-head"><h1>搜尋</h1><p class="desc">輸入字詞，例如「愛」、「禱告」。繁體和簡體文章分開搜尋，可試兩種寫法。</p></div>
+  <div id="search" class="search-box"><noscript>搜尋需要開啟 JavaScript。</noscript></div>
+  <script is:inline src={u('/pagefind/pagefind-ui.js')}></script>
+  <script is:inline>
+  window.addEventListener('DOMContentLoaded',function(){if(!window.PagefindUI)return;new PagefindUI({element:'#search',showSubResults:true,showImages:false,
+    translations:{placeholder:'搜尋文章',clear_search:'清除',load_more:'顯示更多結果',search_label:'搜尋本網站',zero_results:'找不到「[SEARCH_TERM]」的結果',many_results:'找到 [COUNT] 個「[SEARCH_TERM]」的結果',one_result:'找到 1 個「[SEARCH_TERM]」的結果',searching:'正在搜尋「[SEARCH_TERM]」…'}});
+    var q=new URLSearchParams(location.search).get('q');if(q){var i=document.querySelector('#search input');if(i){i.value=q;i.dispatchEvent(new Event('input'));}}});
+  </script>
+</Base>

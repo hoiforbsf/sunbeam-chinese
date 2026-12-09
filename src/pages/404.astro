@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import { u } from '../lib/site';
+---
+<Base title="找不到這一頁" path="/404.html" noindex>
+  <div class="page-head"><h1>找不到這一頁</h1></div>
+  <p>這一頁可能已經搬了位置。您可以用搜尋找文章，或回到主頁。</p>
+  <form action={u('/search/')} method="get" class="search-box"><label for="q">搜尋文章：</label> <input id="q" name="q" type="search" style="font-size:1rem;min-height:48px;padding:0 .6rem"> <button type="submit" class="menu-btn">搜尋</button></form>
+  <p><a class="more" href={u('/')}>回到主頁 ›</a></p>
+</Base>
