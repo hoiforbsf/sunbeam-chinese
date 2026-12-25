@@ -7,7 +7,7 @@ const posts = (await byType('post')).slice(0, 6);
 const sermons = (await byType('sermons')).slice(0, 5);
 const cats = (await termIndex()).filter((x) => x.term.tax === 'category' && !x.term.parent && x.items.length > 0 && x.term.slug !== 'uncategorized')
   .sort((a, b) => b.items.length - a.items.length);
-const hero = '/media/img/2022/07/Peace-1-scaled.webp';
+const hero = '/media/img/2026/12/autumn-pond.webp';
 ---
 <Base path="/" hero image={hero}>
   <script is:inline slot="head" define:vars={{ mapUrl: u('/old-links.json'), base: u('/') }}>
